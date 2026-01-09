@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creator X Academy | Skill-to-Opportunity Accelerator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#6C4EFF;
+  --secondary:#0F172A;
+  --accent:#22C55E;
+  --light:#F8FAFC;
+  --muted:#64748B;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body{color:var(--secondary);line-height:1.7;}
+
+/* GLOBAL */
+section{padding:90px 8%;}
+h1,h2,h3{font-weight:800;}
+p{color:var(--muted);}
+.btn{
+  background:var(--primary);
+  color:#fff;
+  padding:15px 28px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  display:inline-block;
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px rgba(108,78,255,.35);}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:linear-gradient(135deg,#0F172A,#1E293B);
+  color:#fff;
+  display:flex;
+  align-items:center;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:60px;
+}
+.hero h1 span{color:var(--accent);}
+.hero-stats{display:flex;gap:30px;margin-top:30px;}
+.stat{
+  background:rgba(255,255,255,.06);
+  padding:20px;
+  border-radius:14px;
+  text-align:center;
+}
+.stat h2{color:var(--accent);}
+
+/* PROBLEM */
+.problem{background:var(--light);}
+.problem-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.problem-card{
+  background:#fff;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 40px rgba(0,0,0,.05);
+}
+
+/* MODEL */
+.model-steps{display:flex;flex-wrap:wrap;gap:15px;}
+.step{
+  background:var(--secondary);
+  color:#fff;
+  padding:12px 20px;
+  border-radius:30px;
+  font-weight:600;
+}
+
+/* TIERS */
+.tiers{background:var(--light);}
+.tier-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+.tier{
+  background:#fff;
+  border-radius:22px;
+  padding:40px;
+  box-shadow:0 15px 50px rgba(0,0,0,.07);
+  transition:.4s;
+}
+.tier:hover{transform:translateY(-10px);}
+.price{font-size:32px;font-weight:800;color:var(--primary);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--primary),#4F46E5);
+  color:#fff;
+  text-align:center;
+}
+.countdown{font-size:22px;font-weight:600;margin-top:15px;}
+
+/* FOOTER */
+footer{
+  background:var(--secondary);
+  color:#fff;
+  padding:40px 8%;
+  text-align:center;
+}
+
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(15,23,42,.85);
+  backdrop-filter:blur(6px);
+  z-index:999;
+}
+.modal-content{
+  background:#fff;
+  max-width:500px;
+  margin:8% auto;
+  padding:40px;
+  border-radius:20px;
+  animation:scaleIn .4s ease;
+}
+@keyframes scaleIn{
+  from{transform:scale(.9);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+.close{
+  float:right;
+  font-size:28px;
+  cursor:pointer;
+}
+.modal form{
+  margin-top:20px;
+  display:grid;
+  gap:15px;
+}
+.modal input,.modal select,.modal textarea{
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #CBD5E1;
+}
+.modal textarea{height:110px;resize:none;}
+.modal button{
+  background:var(--primary);
+  color:#fff;
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <h1>CREATOR X ACADEMY<br><span>Global Skill-to-Opportunity Accelerator</span></h1>
+      <p style="margin-top:20px;">Learn Skills. Prove Competence. Execute Projects. Access Real Opportunities.</p>
+      <a href="#" class="btn openApply" style="margin-top:30px;">Apply for the Next Cohort</a>
+
+      <div class="hero-stats">
+        <div class="stat"><h2 class="counter" data-target="30">0</h2><p>Cohort Slots</p></div>
+        <div class="stat"><h2 class="counter" data-target="4">0</h2><p>Continents</p></div>
+        <div class="stat"><h2 class="counter" data-target="100">0</h2><p>% Execution</p></div>
+      </div>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" style="width:100%;border-radius:24px;">
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <h2>🚨 The Real Problem</h2>
+  <div class="problem-grid" style="margin-top:40px;">
+    <div class="problem-card">People learn but cannot execute</div>
+    <div class="problem-card">Certificates without capability</div>
+    <div class="problem-card">Talent trapped without exposure</div>
+    <div class="problem-card">Youth waiting for jobs</div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section>
+  <h2>💡 The Creator X Model</h2>
+  <div class="model-steps" style="margin-top:30px;">
+    <div class="step">Learn</div><div class="step">Apply</div>
+    <div class="step">Execute</div><div class="step">Validate</div>
+    <div class="step">Access Opportunity</div><div class="step">Scale</div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section class="tiers">
+  <h2>🎓 3-Tier Accelerator Program</h2>
+  <div class="tier-grid" style="margin-top:50px;">
+    <div class="tier"><h3>🟢 Foundation</h3><p class="price">₦50,000</p></div>
+    <div class="tier"><h3>🔵 Growth</h3><p class="price">₦150,000</p></div>
+    <div class="tier"><h3>🟣 Professional</h3><p class="price">₦1,000,000</p></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>⏳ Next Cohort Intake</h2>
+  <p>Only 30 participants • Global access</p>
+  <div class="countdown" id="countdown"></div>
+  <a href="#" class="btn openApply" style="background:#fff;color:#000;margin-top:30px;">Apply for the Next Cohort</a>
+</section>
+
+<footer>
+  <p>Powered by Star City Prints & Media</p>
+  <p>© 2026 Creator X Academy</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="applyModal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Apply to Creator X Academy</h2>
+    <form id="applyForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="">Select Cohort Tier</option>
+        <option>Foundation Cohort</option>
+        <option>Growth Cohort</option>
+        <option>Professional Cohort</option>
+      </select>
+      <textarea placeholder="Why do you want to join?" required></textarea>
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</div>
+
+<script>
+// COUNTERS
+document.querySelectorAll('.counter').forEach(counter=>{
+  let target=+counter.dataset.target,count=0;
+  let interval=setInterval(()=>{
+    count++;counter.textContent=count;
+    if(count>=target)clearInterval(interval);
+  },30);
+});
+
+// COUNTDOWN
+const deadline=new Date();deadline.setDate(deadline.getDate()+14);
+setInterval(()=>{
+  const diff=deadline-new Date();
+  document.getElementById("countdown").textContent=
+  `Application closes in ${Math.floor(diff/86400000)} days`;
+},60000);
+
+// MODAL
+const modal=document.getElementById("applyModal");
+document.querySelectorAll(".openApply").forEach(btn=>{
+  btn.onclick=e=>{e.preventDefault();modal.style.display="block";}
+});
+document.querySelector(".close").onclick=()=>modal.style.display="none";
+window.onclick=e=>{if(e.target===modal)modal.style.display="none";}
+
+// SUBMIT
+document.getElementById("applyForm").onsubmit=e=>{
+  e.preventDefault();
+  alert("Application submitted successfully!");
+  modal.style.display="none";
+};
+</script>
+
+</body>
+</html>
